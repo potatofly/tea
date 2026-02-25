@@ -40,3 +40,19 @@ python3 -m http.server 8080
 - `index.html`：页面结构
 - `styles.css`：响应式样式
 - `script.js`：商品数据与筛选交互
+
+## 商品图片替换规则
+
+- 每个商品对应一个目录，路径：`assets/products/<商品目录>/`
+- 默认读取文件名：`1.*`、`2.*`、`3.*`、`4.*`
+- 支持格式优先级：`jpg` -> `jpeg` -> `png` -> `webp` -> `svg`
+- 你只需替换对应目录下同编号图片即可，无需改代码
+
+当前商品目录映射：
+
+- `明前龙井` -> `assets/products/longjing/`
+- `祁门红茶` -> `assets/products/qimen/`
+- `凤凰单丛` -> `assets/products/dancong/`
+- `碧螺春` -> `assets/products/biluochun/`
+- `正山小种` -> `assets/products/lapsang/`
+- `铁观音` -> `assets/products/tieguanyin/`
