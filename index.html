@@ -31,7 +31,7 @@
     <footer class="footer">
       <div class="container footer-inner">
         <span>© 2026 Tea Demo</span>
-        <a href="https://gitee.com" target="_blank" rel="noreferrer">Gitee Pages 免费部署</a>
+        <a href="https://zeabur.com" target="_blank" rel="noreferrer">Zeabur 部署</a>
       </div>
     </footer>
 
@@ -48,6 +48,21 @@
         </div>
       </article>
     </template>
+
+    <div class="gallery-modal" id="gallery-modal" aria-hidden="true" role="dialog" aria-label="商品图集">
+      <div class="gallery-panel">
+        <button class="gallery-close" type="button" aria-label="关闭">×</button>
+        <img class="gallery-main-image" alt="" />
+        <div class="gallery-meta">
+          <h3 class="gallery-title"></h3>
+          <div class="gallery-actions">
+            <button type="button" class="gallery-nav" data-nav="prev">上一张</button>
+            <button type="button" class="gallery-nav" data-nav="next">下一张</button>
+          </div>
+        </div>
+        <div class="gallery-thumbs" aria-label="缩略图列表"></div>
+      </div>
+    </div>
 
     <script src="./script.js"></script>
   </body>
